@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تقرير المبادرات التطوعية — نسخة الطباعة</title>
+<style>
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-arabic-400-normal.woff2) format('woff2');font-weight:400;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-latin-400-normal.woff2) format('woff2');font-weight:400;unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-arabic-500-normal.woff2) format('woff2');font-weight:500;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-latin-500-normal.woff2) format('woff2');font-weight:500;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-arabic-700-normal.woff2) format('woff2');font-weight:700;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-latin-700-normal.woff2) format('woff2');font-weight:700;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Messiri;src:url(fonts/el-messiri-arabic-700-normal.woff2) format('woff2');font-weight:700;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Messiri;src:url(fonts/el-messiri-latin-700-normal.woff2) format('woff2');font-weight:700;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Messiri;src:url(fonts/el-messiri-arabic-500-normal.woff2) format('woff2');font-weight:500;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@page{size:A4;margin:0}
+:root{--plum:#4a1940;--plum2:#5e2452;--rose:#b8456f;--gold:#b98a3e;--gold2:#e3c9a0;--ink:#2e1429;--mute:#6f5866;--blush:#fbf3f4;--line:#ecdcd8}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{background:#8a7a84}
+body{font:400 10.6pt/1.7 Tajawal,sans-serif;color:var(--ink)}
+h1,h2,h3{font-family:Messiri,Tajawal,serif;font-weight:700;line-height:1.3}
+img{display:block}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:#fff;margin:0 auto 6mm;page-break-after:always;break-after:page}
+@media print{html,body{background:#fff}.page{margin:0}}
+/* frame */
+.fr{position:absolute;inset:7mm;border:.6mm solid var(--gold);border-radius:2mm;pointer-events:none}
+.fr::after{content:"";position:absolute;inset:1.3mm;border:.2mm solid var(--gold2);border-radius:1.4mm}
+.cn{position:absolute;width:11mm;height:11mm;z-index:2}
+.cn.a{top:4.2mm;right:4.2mm}.cn.b{top:4.2mm;left:4.2mm}.cn.c{bottom:4.2mm;right:4.2mm}.cn.d{bottom:4.2mm;left:4.2mm}
+/* header/footer */
+.hd{position:absolute;top:12mm;right:14mm;left:14mm;height:14mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.3mm solid var(--gold2);padding-bottom:2mm}
+.hd .s{font-size:8.2pt;line-height:1.45;color:var(--mute)}.hd .s b{color:var(--plum);font-weight:700}
+.hd img{height:10.5mm}
+.hd .t{font:700 9pt Messiri,serif;color:var(--rose);text-align:center}
+.ft{position:absolute;bottom:11mm;right:14mm;left:14mm;display:flex;justify-content:space-between;align-items:center;font-size:7.8pt;color:var(--mute);border-top:.3mm solid var(--gold2);padding-top:1.6mm}
+.ft .pn{font:700 9pt Messiri,serif;color:#fff;background:var(--plum);border-radius:50%;width:7mm;height:7mm;display:grid;place-items:center}
+.bd{position:absolute;top:30mm;right:14mm;left:14mm;bottom:20mm;display:flex;flex-direction:column;gap:3.4mm}
+/* initiative head */
+.ih{display:flex;gap:4mm;align-items:center}
+.num{flex:none;width:14mm;height:14mm;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font:700 17pt Messiri,serif;border:.8mm solid var(--gold)}
+.ih h2{font-size:19pt;color:var(--plum);line-height:1.2}
+.tags{display:flex;flex-wrap:wrap;gap:1.5mm;margin-top:1.4mm}
+.tags span{font-size:8pt;font-weight:500;border:.25mm solid var(--line);border-radius:5mm;padding:.2mm 3mm;color:var(--mute);background:#fff}
+.tags .d{background:var(--rose);border-color:var(--rose);color:#fff}
+.slogan{font:500 12pt Messiri,serif;color:var(--rose);text-align:center;background:var(--blush);border-radius:2mm;padding:1.6mm 4mm;border-right:1.2mm solid var(--gold);border-left:1.2mm solid var(--gold)}
+.pp p{text-align:justify;margin-bottom:1.6mm}
+.figs{display:grid;gap:2.5mm}
+.figs div{border:.3mm solid var(--gold2);border-radius:2mm;padding:2mm 2.5mm;background:var(--blush);text-align:center}
+.figs b{display:block;font:700 17pt/1.1 Messiri,serif;color:var(--plum2)}
+.figs span{font-size:8pt;color:var(--mute);line-height:1.35;display:block;margin-top:.6mm}
+.ls{display:grid;gap:3mm}
+.box{border:.3mm solid var(--line);border-radius:2.4mm;padding:2.6mm 3.4mm;background:#fff;border-top:1mm solid var(--rose)}
+.box h3{font-size:11pt;color:var(--plum);margin-bottom:1mm}
+.box ul{list-style:none}.box li{position:relative;padding-right:4mm;margin:.5mm 0;font-size:9.8pt;line-height:1.55}
+.box li::before{content:"";position:absolute;right:0;top:2.1mm;width:1.7mm;height:1.7mm;border-radius:50%;background:var(--gold)}
+.lk{display:flex;gap:3mm}
+.lk a{flex:1;display:flex;gap:3mm;align-items:center;border:.3mm solid var(--gold2);border-radius:2.4mm;padding:2mm 3mm;text-decoration:none;color:inherit;background:var(--blush)}
+.lk img{width:19mm;height:19mm;background:#fff;padding:1mm;border-radius:1mm}
+.lk b{display:block;font-size:10pt;color:var(--plum)}.lk small{display:block;direction:ltr;text-align:right;font-size:8pt;color:var(--mute)}
+/* evidence */
+.et{display:flex;align-items:center;gap:3mm;font:700 13pt Messiri,serif;color:var(--plum)}
+.et::before,.et::after{content:"";flex:1;height:.3mm;background:linear-gradient(90deg,transparent,var(--gold))}
+.et::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.row{display:flex;gap:4mm;justify-content:center}
+.ph{flex:none;display:flex;flex-direction:column;align-items:center}
+.ph .im{background:#fff;padding:1.6mm;border:.25mm solid var(--gold2);border-radius:1.6mm;box-shadow:0 .8mm 2.4mm rgba(74,25,64,.18);position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:.8mm}
+.ph .cap{font-size:7.6pt;color:var(--mute);text-align:center;line-height:1.35;margin-top:1.2mm;max-width:100%}
+.ph .vb{position:absolute;top:3mm;right:3mm;background:rgba(46,20,41,.82);color:#fff;font-size:7pt;border-radius:1mm;padding:.2mm 1.8mm}
+.side{display:grid;gap:6mm;align-items:start}
+.blk{padding-top:4mm;border-top:.4mm dashed var(--gold2)}
+.blk:first-child{padding-top:0;border-top:0}
+/* cover */
+.cover{background:var(--plum);color:#fbeff3}
+.cover .glow{position:absolute;inset:0;background:radial-gradient(70% 55% at 80% 20%,#6d2a5f 0,transparent 70%),radial-gradient(50% 40% at 10% 90%,#5a1f4e 0,transparent 70%)}
+.cover .fr{border-color:#c0955399}.cover .fr::after{border-color:#c0955355}
+.cv{position:absolute;inset:16mm 18mm;display:flex;flex-direction:column}
+.cv .top{display:flex;justify-content:space-between;align-items:center;font-size:9pt;line-height:1.6;color:#e9cfdb}
+.cv .moe{background:#fff;border-radius:2.5mm;padding:2mm 3mm}.cv .moe img{height:13mm}
+.cv .k{color:var(--gold);font:700 11pt Tajawal;margin-top:14mm}
+.cv h1{font-size:33pt;color:#fff;line-height:1.2;margin-top:2mm}
+.cv .sub{font:500 14pt Messiri,serif;color:#f3c9d9;margin-top:2mm}
+.fan{position:relative;height:98mm;margin:9mm 0 4mm}
+.fan .im{position:absolute;top:50%;left:50%;width:58mm;height:74mm;background:#fff;padding:2mm;border-radius:2.5mm;box-shadow:0 3mm 8mm rgba(0,0,0,.45)}
+.fan img{width:100%;height:100%;object-fit:cover;border-radius:1.2mm}
+.fan .im:nth-child(1){transform:translate(-128%,-50%) rotate(-9deg)}
+.fan .im:nth-child(2){transform:translate(28%,-50%) rotate(9deg)}
+.fan .im:nth-child(3){transform:translate(-50%,-53%);z-index:2;width:64mm;height:82mm}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.who div{border:.3mm solid #c0955388;border-radius:3mm;padding:3mm 4mm;background:rgba(255,255,255,.06)}
+.who small{display:block;color:#e2b8c9;font-size:8.5pt}.who b{font:700 14pt Messiri,serif;color:#fff}
+.st{display:flex;justify-content:space-between;margin-top:6mm;padding-top:4mm;border-top:.3mm solid #c0955366}
+.st div{text-align:center;flex:1}.st b{display:block;font:700 22pt/1 Messiri,serif;color:var(--gold)}.st span{font-size:9pt;color:#f0d6e1}
+.yr{margin-top:auto;text-align:center;font-size:9pt;color:#d9b6c6}
+/* about */
+.meta{width:100%;border-collapse:collapse;font-size:10pt}
+.meta th{text-align:right;width:32mm;background:var(--plum);color:#fff;font-weight:500;padding:1.8mm 3mm;border-bottom:.3mm solid #fff}
+.meta td{padding:1.8mm 3mm;background:var(--blush);border-bottom:.3mm solid #fff;font-weight:500}
+.dom div{display:grid;grid-template-columns:40mm 1fr 6mm;align-items:center;gap:3mm;font-size:9.5pt;margin:1.2mm 0}
+.dom i{display:block;height:3mm;border-radius:2mm;background:linear-gradient(90deg,var(--rose),#d77b9c)}
+.dom b{text-align:left}
+.toc{list-style:none}
+.toc li{display:flex;align-items:baseline;gap:2mm;padding:1.3mm 0;font-size:10pt}
+.toc .n{font:700 10pt Messiri,serif;color:var(--gold);width:6mm}
+.toc .dots{flex:1;border-bottom:.35mm dotted var(--gold2);transform:translateY(-1mm)}
+.toc .p{font:700 10pt Messiri,serif;color:var(--plum)}
+/* end */
+.eg{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.eg div{border:.3mm solid var(--gold2);border-radius:2.4mm;padding:3mm 4mm;background:var(--blush)}
+.eg b{display:block;font:700 11.5pt Messiri,serif;color:var(--plum);margin-bottom:.6mm}.eg span{font-size:9.6pt}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:4mm}
+.sig div{border:.3mm solid var(--gold2);border-radius:2.4mm;padding:4mm 5mm;height:46mm;position:relative}
+.sig small{color:var(--mute);display:block;font-size:9pt}.sig b{font:700 14pt Messiri,serif;color:var(--plum)}
+.sig em{position:absolute;bottom:4mm;right:5mm;left:5mm;border-top:.3mm dashed #b99aaa;padding-top:1.4mm;font-style:normal;color:var(--mute);font-size:9pt}
+.close{margin-top:auto;text-align:center;background:var(--plum);color:#fff;border-radius:3mm;padding:6mm;font:500 15pt Messiri,serif}
+.close small{display:block;font:400 9pt Tajawal;color:#e9cfdb;margin-top:1.5mm}
+</style>
+</head>
+<body>
+<div id="doc"></div>
+<script src="data.js"></script>
+<script src="sizes.js"></script>
+<script>
+{
+const D=window.D,I=window.I,AR=window.AR;
+const N=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const X=id=>I.find(x=>x.id===id), K=id=>I.findIndex(x=>x.id===id);
+const W=182, GAP=4, PAD=3.7, CAP=6.2;
+const rose=`<svg viewBox="0 0 40 40"><g fill="#b98a3e">${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cx="20" cy="9" rx="4" ry="8" transform="rotate(${a} 20 20)" opacity=".55"/>`).join('')}</g><circle cx="20" cy="20" r="6.5" fill="#4a1940"/><circle cx="20" cy="20" r="2.6" fill="#e3c9a0"/></svg>`;
+const corners=['a','b','c','d'].map(c=>`<div class="cn ${c}">${rose}</div>`).join('');
+// find gallery item meta
+const item=(i,name)=>{const g=X(i).g.find(g=>g[0]===name);const vid=g[3]==='vid';return{src:vid?`img/poster-${name}.jpg`:`img/${name}.jpg`,cap:g[1],vid,ar:AR[vid?'poster-'+name:name]}};
+// justified row: fills width W exactly, capped at max height
+const row=(i,names,max,width=W)=>{const its=names.map(n=>item(i,n));const sum=its.reduce((a,b)=>a+b.ar,0);
+ let h=(width-GAP*(its.length-1)-PAD*its.length)/sum;if(h>max)h=max;
+ return `<div class="row">${its.map(t=>{const w=h*t.ar;return `<figure class="ph" style="width:${(w+PAD).toFixed(2)}mm"><div class="im" style="width:${(w+PAD).toFixed(2)}mm;height:${(h+PAD).toFixed(2)}mm"><img src="${t.src}" alt="">${t.vid?'<span class="vb">مقطع مرئي</span>':''}</div><figcaption class="cap">${esc(t.cap.replace(' (مقطع مرئي)',''))}</figcaption></figure>`}).join('')}</div>`};
+const head=i=>{const x=X(i),k=K(i);return `<div class="ih"><div class="num">${N(k+1)}</div><div><h2>${esc(x.t)}</h2><div class="tags"><span class="d">${D[x.d]}</span><span>${esc(x.role)}</span><span>${esc(x.when)}</span></div></div></div>`};
+const slog=i=>X(i).slogan?`<div class="slogan">${esc(X(i).slogan)}</div>`:'';
+const paras=i=>`<div class="pp">${X(i).p.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`;
+const figs=(i,c)=>`<div class="figs" style="grid-template-columns:repeat(${c},1fr)">${X(i).figs.map(f=>`<div><b>${f[0]}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`;
+const lists=(i,c,which)=>{const L=(X(i).lists||[]).filter((l,j)=>!which||which.includes(j));return `<div class="ls" style="grid-template-columns:repeat(${c},1fr)">${L.map(l=>`<div class="box"><h3>${esc(l[0])}</h3><ul>${l[1].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`};
+const links=i=>`<div class="lk">${X(i).links.map(l=>`<a href="${l[3]}"><img src="img/${l[0]}.png" alt=""><span><b>${esc(l[1])}</b><small>${esc(l[2])}</small></span></a>`).join('')}</div>`;
+const et=t=>`<div class="et">${esc(t)}</div>`;
+const side=(i,imgs,imgW,extra='',below=false)=>{const x=X(i);
+ const col=imgs.map(n=>{const t=item(i,n);const h=(imgW-PAD)/t.ar;return `<figure class="ph" style="width:${imgW}mm"><div class="im" style="width:${imgW}mm;height:${(h+PAD).toFixed(2)}mm"><img src="${t.src}" alt="">${t.vid?'<span class="vb">مقطع مرئي</span>':''}</div><figcaption class="cap">${esc(t.cap.replace(' (مقطع مرئي)',''))}</figcaption></figure>`}).join('');
+ return `<div class="blk">${head(i)}<div class="side" style="grid-template-columns:1fr ${imgW}mm;margin-top:3mm"><div style="display:flex;flex-direction:column;gap:3mm">${slog(i)}${paras(i)}${x.lists&&!below?lists(i,1):''}${extra}</div><div style="display:flex;flex-direction:column;gap:3mm">${col}</div></div>${x.lists&&below?`<div style="margin-top:3mm">${lists(i,2)}</div>`:''}</div>`};
+// pages: [section-title, html, anchor-id]
+const P=[];
+const pg=(t,html,id)=>P.push({t,html,id});
+// about
+const cnt={};I.forEach(x=>cnt[x.d]=(cnt[x.d]||0)+1);const mx=Math.max(...Object.values(cnt));
+pg('بطاقة التقرير',`<h2 style="font-size:20pt;color:var(--plum)">بطاقة التقرير</h2>
+<div class="pp"><p>يوثّق هذا التقرير المبادرات التطوعية والتربوية التي صمّمتها ونفّذتها الأستاذة ليلى عبدالله العتيبي في الثانوية الحادية والعشرون بالطائف خلال العام الدراسي ١٤٤٨هـ. تتنوع المبادرات بين التحول الرقمي ودعم نواتج التعلم، وغرس القيم وتهذيب السلوك، ومكافحة التنمر، والشراكة مع الأسرة، والعمل التطوعي، والتحفيز والتكريم، وتعزيز الهوية الوطنية. ولكل مبادرة صفحة تعرض فكرتها وأهدافها وما نُفّذ فيها، تليها شواهدها المصوّرة.</p></div>
+<table class="meta"><tr><th>المدرسة</th><td>الثانوية الحادية والعشرون (بنات) — الطائف</td></tr><tr><th>الجهة</th><td>الإدارة العامة للتعليم بمحافظة الطائف — وزارة التعليم</td></tr><tr><th>المعلمة</th><td>أ. ليلى عبدالله العتيبي — معلمة الفيزياء، ومسؤولة القدرات والتحصيلي</td></tr><tr><th>مديرة المدرسة</th><td>أ. نوال الجعيد</td></tr><tr><th>العام الدراسي</th><td>١٤٤٨هـ</td></tr><tr><th>المستفيدون</th><td>طالبات المدرسة، والمعلمات، وأولياء الأمور</td></tr></table>
+<div style="display:grid;grid-template-columns:1fr 1.15fr;gap:5mm">
+<div class="box"><h3>المبادرات حسب المجال</h3><div class="dom">${Object.entries(D).map(([k,v])=>`<div><span>${v}</span><i style="width:${cnt[k]/mx*100}%"></i><b>${N(cnt[k])}</b></div>`).join('')}</div></div>
+<div class="box"><h3>فهرس المبادرات</h3><ol class="toc" id="toc"></ol></div></div>`);
+// qudrat
+pg('منصة القدرات والتحصيلي',`${head('qudrat')}${slog('qudrat')}${paras('qudrat')}${figs('qudrat',6)}${lists('qudrat',2)}${links('qudrat')}${et('تقرير الإنجاز المعتمد')}${row('qudrat',['qudrat-p-1','qudrat-p-2','qudrat-p-3','qudrat-p-4','qudrat-p-5'],32)}`,'qudrat');
+pg('منصة القدرات والتحصيلي — الشواهد',`${et('حفل التدشين وأقسام المنصة')}${row('qudrat',['qudrat-site','qudrat-launch-1'],56)}${row('qudrat',['qudrat-launch-2','qudrat-launch-3','qudrat-launch-4'],38)}${row('qudrat',['qudrat-sec-1','qudrat-sec-2','qudrat-sec-3'],38)}${row('qudrat',['qudrat-sec-4','qudrat-sec-5','qudrat-sec-6'],38)}`);
+// qiyam
+pg('سفيرات القيم',`${head('qiyam')}${slog('qiyam')}${paras('qiyam')}${lists('qiyam',2)}${links('qiyam')}`,'qiyam');
+pg('سفيرات القيم — الشواهد',`${et('رسائل القيم الأسبوعية')}${row('qiyam',['qiyam-yakfihim','qiyam-nusamih','qiyam-salat','qiyam-lafz'],62)}${row('qiyam',['qiyam-yasmaani','qiyam-maallah','qiyam-zulm','tasamuh-paper'],62)}${et('جرعة إيجابية وتقرير البرنامج')}${row('qiyam',['qiyam-jar','qiyam-jurah','qiyam-rep-1','qiyam-rep-2'],56)}`);
+pg('سفيرات القيم — أسبوع التسامح',`${et('بطاقات قيمة التسامح وبطاقات التقدير')}${row('qiyam',['tasamuh-1','tasamuh-3','tasamuh-5'],60)}${row('qiyam',['tasamuh-6','tasamuh-4'],60)}${row('qiyam',['tasamuh-2','tasamuh-7'],60)}`);
+// ward
+pg('ورد الطائف… لا شوك فيه',`${head('ward')}${slog('ward')}${paras('ward')}${figs('ward',4)}${lists('ward',2)}`,'ward');
+pg('ورد الطائف… لا شوك فيه — الشواهد',`${et('إعلان المبادرة وخطتها المعتمدة')}${row('ward',['ward-1','ward-2'],62)}${row('ward',['ward-p-1','ward-p-2','ward-p-3'],68)}${row('ward',['ward-p-4','ward-p-8'],68)}`);
+// bareed
+pg('بريد السعادة',`${head('bareed')}${slog('bareed')}${paras('bareed')}${lists('bareed',1)}${et('الشواهد')}${row('bareed',['bareed','bareed-stamp','bareed-1'],62)}${row('bareed',['bareed-2','bareed-3'],50)}`,'bareed');
+// smalls
+pg('مبادرة «اطمئن» · فيزياء العطاء',`<div class="blk">${head('itmaen')}<div style="margin-top:3mm;display:flex;flex-direction:column;gap:3mm">${slog('itmaen')}${paras('itmaen')}${links('itmaen')}</div></div>${side('physics',['tatawu-physics'],78)}`,'itmaen');
+pg('أثر يبقى وأجر يرقى · فصلي أجمل بترتيبي',`${side('athar',['athar'],46,'',true)}${side('fasli',['fasli'],36,'',true)}`,'athar');
+pg('بصمتي في مدرستي',`${head('basmati')}${slog('basmati')}${paras('basmati')}${et('الشواهد')}${row('basmati',['basmati-takreem','basmati-shukr'],100)}${row('basmati',['basmati-risala'],62)}`,'basmati');
+pg('بالعلم نرتقي · الرسالة الوطنية',`${side('nujoom',['ilm-nujoom'],70)}${side('watan',['watan'],80)}`,'nujoom');
+pg('الخاتمة',`<h2 style="font-size:20pt;color:var(--plum)">الأثر العام للمبادرات</h2>
+<div class="pp"><p>تكاملت المبادرات لتبني الطالبة علماً وقيماً: منصة رقمية للتعلم الذاتي، وبرامج قيمية تتحول إلى سلوك، وقنوات آمنة لمواجهة التنمر، وتواصل إيجابي مع الأسرة، وفرص للعطاء والتطوع داخل المدرسة.</p></div>
+<div class="eg"><div><b>بيئة آمنة ومطمئنة</b><span>قنوات للتعبير والبلاغ والإنصات، وثقافة لطف ورفض للتنمر.</span></div><div><b>قيم تتحول إلى سلوك</b><span>رسائل أسبوعية وأنشطة تطبيقية تجعل القيم جزءاً من يوم الطالبة.</span></div><div><b>تعلّم ذاتي وجاهزية</b><span>منصة رقمية مجانية للتدريب على القدرات والتحصيلي في أي وقت.</span></div><div><b>شراكة مع الأسرة</b><span>رسائل تقدير متبادلة بين المعلمة وولية الأمر تعزز تميّز الطالبة.</span></div></div>
+<div class="box"><h3>التوصيات والخطوات القادمة</h3><ul><li>استمرار المبادرات القيمية وصندوق الشوك وسفيرات الورد طوال العام الدراسي.</li><li>إثراء بنك أسئلة المنصة واختباراتها دورياً بمشاركة معلمات المواد العلمية.</li><li>قياس الأثر بمقارنة نتائج الاستبيانات القبلية والبعدية ونتائج القدرات والتحصيلي الفعلية.</li><li>تعميم التجربة على مدارس أخرى بوصفها نموذجاً قابلاً للتوسع.</li></ul></div>
+<div class="sig"><div><small>المعلمة ومسؤولة القدرات والتحصيلي</small><b>أ. ليلى عبدالله العتيبي</b><em>التوقيع</em></div><div><small>مديرة المدرسة</small><b>أ. نوال الجعيد</b><em>التوقيع والختم</em></div></div>
+<div class="close">«بالعلم نرتقي.. وبالعطاء نصنع الأثر»<small>الثانوية الحادية والعشرون — الطائف · ١٤٤٨هـ</small></div>`);
+// toc page numbers (cover is page 1)
+const pnum={};P.forEach((p,j)=>{if(p.id)pnum[p.id]=j+2});
+const pageOf=id=>{let best=null;for(const x of I){if(pnum[x.id])best=pnum[x.id];if(x.id===id)return pnum[id]||best}};
+const ev=I.reduce((a,x)=>a+x.g.length+(x.links||[]).length,0);
+const cover=`<section class="page cover"><div class="glow"></div><div class="fr"></div><div class="cv">
+<div class="top"><div>المملكة العربية السعودية<br>وزارة التعليم — الإدارة العامة للتعليم بمحافظة الطائف<br>الثانوية الحادية والعشرون</div><div class="moe"><img src="img/moe-logo.png" alt=""></div></div>
+<div class="k">ملف إنجاز · العام الدراسي ١٤٤٨هـ</div><h1>تقرير المبادرات التطوعية والتربوية</h1><div class="sub">عطاءٌ يصنع أثراً.. ومبادراتٌ تبني الطالبة علماً وقيماً</div>
+<div class="fan"><div class="im"><img src="img/qiyam-yakfihim.jpg"></div><div class="im"><img src="img/tatawu-physics.jpg"></div><div class="im"><img src="img/ilm-nujoom.jpg"></div></div>
+<div class="who"><div><small>إعداد وتنفيذ</small><b>أ. ليلى عبدالله العتيبي</b><small>معلمة الفيزياء · مسؤولة القدرات والتحصيلي</small></div><div><small>مديرة المدرسة</small><b>أ. نوال الجعيد</b><small>الثانوية الحادية والعشرون بالطائف</small></div></div>
+<div class="st">${[[I.length,'مبادرة'],[Object.keys(D).length,'مجالات'],[ev,'شاهداً ورابطاً'],[4,'مقاطع مرئية']].map(s=>`<div><b>${N(s[0])}</b><span>${s[1]}</span></div>`).join('')}</div>
+</div></section>`;
+document.getElementById('doc').innerHTML=cover+P.map((p,j)=>`<section class="page">${corners}<div class="fr"></div>
+<div class="hd"><div class="s"><b>الثانوية الحادية والعشرون</b><br>الإدارة العامة للتعليم بمحافظة الطائف</div><div class="t">${esc(p.t)}</div><img src="img/moe-logo.png" alt=""></div>
+<div class="bd">${p.html}</div>
+<div class="ft"><span>تقرير المبادرات التطوعية والتربوية — أ. ليلى عبدالله العتيبي · ١٤٤٨هـ</span><span class="pn">${N(j+2)}</span></div></section>`).join('');
+document.getElementById('toc').innerHTML=I.map((x,k)=>`<li><span class="n">${N(k+1)}</span><span>${esc(x.t)}</span><span class="dots"></span><span class="p">${N(pageOf(x.id))}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
